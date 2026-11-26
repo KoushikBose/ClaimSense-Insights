@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+
+# generated at runtime (python database.py / every question asked)
+insights.db
+audit_log.txt
+
+# editor
+.vscode/
